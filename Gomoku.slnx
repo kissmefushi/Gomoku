@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Gomoku.ConsoleApp/Gomoku.ConsoleApp.csproj" />
+  <Project Path="Gomoku.Core/Gomoku.Core.csproj" />
+  <Project Path="Gomoku.Tests/Gomoku.Tests.csproj" />
+</Solution>
